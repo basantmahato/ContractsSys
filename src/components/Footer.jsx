@@ -8,7 +8,7 @@ const Footer = () => {
           Created by <span className="footer-author">Basant</span>
         </p>
         <a 
-          href="https://github.com/basantmahato/ContractSys" 
+          href="https://github.com/basantmahato/ContractsSys" 
           target="_blank" 
           rel="noopener noreferrer"
           className="footer-link"
